@@ -11,7 +11,7 @@ JSON Data
  "email":"manish.dhote@hotwaxsystems.com"
  "address":[
 	    {
-	     "TemporaryAaddress":"vijay nagar",
+	     "TemporaryAaddress":"Vijay Nagar",
  	     "city":"Indore",
 	     "state":"Madhya Pradesh",
 	     "country":"India",
@@ -28,7 +28,9 @@ JSON Data
  ]
  }
  
- =======================================================================================================
+
+***
+
  
  Data Insert Queries
  
@@ -52,13 +54,17 @@ JSON Data
   
 10) insert into Party_contact_mech_purpose('party_id',contact_mech_id,contact_mech_purpose_type_id,fromDate*) values ('1000','1000','PHONE_WORK')
 
-=============================================================================================================
+
+
+***
+
 
 select Queries
 
-Find address by the person name:-
+Find the address by the person's name:-
 select * from postal_address where contact_mech_id IN (select contact_mech_id from party_contact_mech where party_id IN (select party_id from person where first_name='Manish'))
 
-======================
-Find person contact number:-
+***
+
+Find person's contact number:-
 select * from telecom_number where contact_mech_id IN (select contact_mech_id from party_contact_mech where party_id IN (select party_id from person where first_name='Manish'))
