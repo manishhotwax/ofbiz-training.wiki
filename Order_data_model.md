@@ -73,14 +73,14 @@ OrderItem
 # SQL Query for OrderItem
 
  insert into OrderItem(order_id, orderItemSeqId, orderItemTypeId, productId, supplierProductId, quantity, unitPrice, statusId)
-  values('ORD1111', '100', 'PRODUCT_ORDER_ITEM', 'ZUDIO1', '1', '$65', 'ITEM_APPROVED');
+  values('ORD1112', '100', 'PRODUCT_ORDER_ITEM', 'ZUDIO1', '1', '$65', 'ITEM_APPROVED');
 
  insert into OrderItem(order_id, orderItemSeqId, orderItemTypeId, productId, supplierProductId, quantity, unitPrice, statusId)
   values('ORD1112', '101', 'RENTAL_ORDER_ITEM', 'ZUDIO2', '1', '$100', 'ITEM_REJECTED');
 
- select * from order_header where(order_id='ORD1111');
+ select * from order_header where(order_id='ORD1112');
 
- select * from order_header where(order_id='ORD1111', statusId='ITEM_APPROVED');
+ select * from order_header where(order_id='ORD1112', statusId='ITEM_APPROVED');
 
  select * from order_header where(order_id='ORD1112', productId='ZUDIO2', statusId='ITEM_REJECTED');
 
