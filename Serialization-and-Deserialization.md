@@ -1,6 +1,6 @@
 **Serialization **
 
-Serialization in Java is a mechanism for writing the state of an object into a byte stream. It is mainly used in Hibernate, RMI, JPA, EJB and JMS technologies.
+Serialization in Java is a mechanism for writing the state of an object into a byte stream. It is mainly used in Hibernate, RMI, JPA, EJB, and JMS technologies.
 
 The reverse operation of serialization is called deserialization where the byte stream is converted into an object. The serialization and deserialization process is platform-independent, which means you can serialize an object on one platform and deserialize it on a different platform.
 
