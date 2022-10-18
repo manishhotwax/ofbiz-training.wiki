@@ -1,4 +1,4 @@
-**Serialization **
+**Serialization**
 
 Serialization in Java is a mechanism for writing the state of an object into a byte stream. It is mainly used in Hibernate, RMI, JPA, EJB, and JMS technologies.
 
